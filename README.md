@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ In computing terms, typically what does CLI stand for?**
+**❓ How many bits make up the significand portion of a single precision floating point number?**
 
 Choose your answer:
 
-**A.** Common Language Input
+**A.** 53
 
-**B.** Control Line Interface
+**B.** 8
 
-**C.** Command Line Interface
+**C.** 15
 
-**D.** Common Language Interface
+**D.** 23
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Command Line Interface**
+### ✅ Correct Answer: **D**
+**23**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
