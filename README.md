@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ How many bits make up the significand portion of a single precision floating point number?**
+**❓ Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?**
 
 Choose your answer:
 
-**A.** 53
+**A.** Corrupted Blood
 
-**B.** 8
+**B.** Heartbleed
 
-**C.** 15
+**C.** Shellshock
 
-**D.** 23
+**D.** Shellscript
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**23**
+### ✅ Correct Answer: **B**
+**Heartbleed**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
