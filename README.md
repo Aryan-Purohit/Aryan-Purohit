@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?**
+**❓ In computing, what does LAN stand for?**
 
 Choose your answer:
 
-**A.** Corrupted Blood
+**A.** Local Area Network
 
-**B.** Heartbleed
+**B.** Land Address Navigation
 
-**C.** Shellshock
+**C.** Light Access Node
 
-**D.** Shellscript
+**D.** Long Antenna Node
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Heartbleed**
+### ✅ Correct Answer: **A**
+**Local Area Network**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
