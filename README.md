@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ In computing, what does LAN stand for?**
+**❓ While Apple was formed in California, in which western state was Microsoft founded?**
 
 Choose your answer:
 
-**A.** Local Area Network
+**A.** New Mexico
 
-**B.** Land Address Navigation
+**B.** Arizona
 
-**C.** Light Access Node
+**C.** Washington
 
-**D.** Long Antenna Node
+**D.** Colorado
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **A**
-**Local Area Network**
+**New Mexico**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
