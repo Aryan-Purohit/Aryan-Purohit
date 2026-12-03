@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ While Apple was formed in California, in which western state was Microsoft founded?**
+**❓ In programming, the ternary operator is mostly defined with what symbol(s)?**
 
 Choose your answer:
 
-**A.** New Mexico
+**A.** ?:
 
-**B.** Arizona
+**B.** if then
 
-**C.** Washington
+**C.** ??
 
-**D.** Colorado
+**D.** ?
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **A**
-**New Mexico**
+**?:**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
