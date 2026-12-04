@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ In programming, the ternary operator is mostly defined with what symbol(s)?**
+**❓ The Harvard architecture for micro-controllers added which additional bus?**
 
 Choose your answer:
 
-**A.** ?:
+**A.** Data
 
-**B.** if then
+**B.** Instruction
 
-**C.** ??
+**C.** Control
 
-**D.** ?
+**D.** Address
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**?:**
+### ✅ Correct Answer: **B**
+**Instruction**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
