@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ The Harvard architecture for micro-controllers added which additional bus?**
+**❓ Which programming language shares its name with an island in Indonesia?**
 
 Choose your answer:
 
-**A.** Data
+**A.** Python
 
-**B.** Instruction
+**B.** Java
 
-**C.** Control
+**C.** C
 
-**D.** Address
+**D.** Jakarta
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **B**
-**Instruction**
+**Java**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
