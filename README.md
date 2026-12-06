@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ Which programming language shares its name with an island in Indonesia?**
+**❓ The Windows OS was delevoped by which company?**
 
 Choose your answer:
 
-**A.** Python
+**A.** Microsoft
 
-**B.** Java
+**B.** IBM
 
-**C.** C
+**C.** Nokia
 
-**D.** Jakarta
+**D.** Apple
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Java**
+### ✅ Correct Answer: **A**
+**Microsoft**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
