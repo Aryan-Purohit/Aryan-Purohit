@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ The Windows OS was delevoped by which company?**
+**❓ Which of the following computer components can be built using only NAND gates?**
 
 Choose your answer:
 
-**A.** Microsoft
+**A.** ALU
 
-**B.** IBM
+**B.** CPU
 
-**C.** Nokia
+**C.** Register
 
-**D.** Apple
+**D.** RAM
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **A**
-**Microsoft**
+**ALU**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
