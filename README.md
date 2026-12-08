@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ Which of the following computer components can be built using only NAND gates?**
+**❓ What port does HTTP run on?**
 
 Choose your answer:
 
-**A.** ALU
+**A.** 53
 
-**B.** CPU
+**B.** 80
 
-**C.** Register
+**C.** 443
 
-**D.** RAM
+**D.** 23
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**ALU**
+### ✅ Correct Answer: **B**
+**80**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
