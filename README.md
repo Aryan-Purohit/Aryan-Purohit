@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What port does HTTP run on?**
+**❓ What does LTS stand for in the software market?**
 
 Choose your answer:
 
-**A.** 53
+**A.** Long Term Support
 
-**B.** 80
+**B.** Ludicrous Turbo Speed
 
-**C.** 443
+**C.** Long Taco Service
 
-**D.** 23
+**D.** Ludicrous Transfer Speed
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**80**
+### ✅ Correct Answer: **A**
+**Long Term Support**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
