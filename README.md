@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ The programming language 'Swift' was created to replace what other programming language?**
+**❓ What does LTS stand for in the software market?**
 
 Choose your answer:
 
-**A.** C++
+**A.** Ludicrous Turbo Speed
 
-**B.** Objective-C
+**B.** Ludicrous Transfer Speed
 
-**C.** Ruby
+**C.** Long Term Support
 
-**D.** C#
+**D.** Long Taco Service
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Objective-C**
+### ✅ Correct Answer: **C**
+**Long Term Support**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
