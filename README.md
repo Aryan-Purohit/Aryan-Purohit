@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What does LTS stand for in the software market?**
+**❓ While Apple was formed in California, in which western state was Microsoft founded?**
 
 Choose your answer:
 
-**A.** Ludicrous Turbo Speed
+**A.** New Mexico
 
-**B.** Ludicrous Transfer Speed
+**B.** Arizona
 
-**C.** Long Term Support
+**C.** Washington
 
-**D.** Long Taco Service
+**D.** Colorado
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Long Term Support**
+### ✅ Correct Answer: **A**
+**New Mexico**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
