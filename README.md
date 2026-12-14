@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What was the name of the image that features as the default background wallpaper for Windows XP?**
+**❓ What is the code name for the mobile operating system Android 7.0?**
 
 Choose your answer:
 
-**A.** Tulips
+**A.** Marshmallow
 
-**B.** Azul
+**B.** Nougat
 
-**C.** Bliss
+**C.** Ice Cream Sandwich
 
-**D.** Red moon desert
+**D.** Jelly Bean
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Bliss**
+### ✅ Correct Answer: **B**
+**Nougat**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
