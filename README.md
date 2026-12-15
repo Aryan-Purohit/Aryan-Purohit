@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What is the code name for the mobile operating system Android 7.0?**
+**❓ What is the main CPU is the Sega Mega Drive / Sega Genesis?**
 
 Choose your answer:
 
-**A.** Marshmallow
+**A.** Zilog Z80
 
-**B.** Nougat
+**B.** Motorola 68000
 
-**C.** Ice Cream Sandwich
+**C.** Yamaha YM2612
 
-**D.** Jelly Bean
+**D.** Intel 8088
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **B**
-**Nougat**
+**Motorola 68000**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
