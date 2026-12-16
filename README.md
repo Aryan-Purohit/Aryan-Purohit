@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What is the main CPU is the Sega Mega Drive / Sega Genesis?**
+**❓ What does the term MIME stand for, in regards to computing?**
 
 Choose your answer:
 
-**A.** Zilog Z80
+**A.** Multipurpose Internet Mail Extensions
 
-**B.** Motorola 68000
+**B.** Mail Interleave Method Exchange
 
-**C.** Yamaha YM2612
+**C.** Mail Internet Mail Exchange
 
-**D.** Intel 8088
+**D.** Multipurpose Interleave Mail Exchange
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Motorola 68000**
+### ✅ Correct Answer: **A**
+**Multipurpose Internet Mail Extensions**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
