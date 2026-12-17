@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What does the term MIME stand for, in regards to computing?**
+**❓ What does the International System of Quantities refer 1024 bytes as?**
 
 Choose your answer:
 
-**A.** Multipurpose Internet Mail Extensions
+**A.** Kibibyte
 
-**B.** Mail Interleave Method Exchange
+**B.** Kilobyte
 
-**C.** Mail Internet Mail Exchange
+**C.** Kylobyte
 
-**D.** Multipurpose Interleave Mail Exchange
+**D.** Kelobyte
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **A**
-**Multipurpose Internet Mail Extensions**
+**Kibibyte**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
