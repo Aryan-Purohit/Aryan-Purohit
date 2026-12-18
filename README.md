@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What does the International System of Quantities refer 1024 bytes as?**
+**❓ Who invented the "Spanning Tree Protocol"?**
 
 Choose your answer:
 
-**A.** Kibibyte
+**A.** Radia Perlman
 
-**B.** Kilobyte
+**B.** Paul Vixie
 
-**C.** Kylobyte
+**C.** Michael Roberts
 
-**D.** Kelobyte
+**D.** Vint Cerf
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **A**
-**Kibibyte**
+**Radia Perlman**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
