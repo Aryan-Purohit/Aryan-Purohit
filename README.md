@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ Who invented the "Spanning Tree Protocol"?**
+**❓ In CSS, which of these values CANNOT be used with the "position" property?**
 
 Choose your answer:
 
-**A.** Radia Perlman
+**A.** static
 
-**B.** Paul Vixie
+**B.** center
 
-**C.** Michael Roberts
+**C.** relative
 
-**D.** Vint Cerf
+**D.** absolute
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**Radia Perlman**
+### ✅ Correct Answer: **B**
+**center**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
