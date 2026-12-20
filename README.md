@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ In CSS, which of these values CANNOT be used with the "position" property?**
+**❓ When Gmail first launched, how much storage did it provide for your email?**
 
 Choose your answer:
 
-**A.** static
+**A.** 1GB
 
-**B.** center
+**B.** 512MB
 
-**C.** relative
+**C.** Unlimited
 
-**D.** absolute
+**D.** 5GB
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**center**
+### ✅ Correct Answer: **A**
+**1GB**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
