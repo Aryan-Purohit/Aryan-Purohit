@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ When Gmail first launched, how much storage did it provide for your email?**
+**❓ The C programming language was created by this American computer scientist. **
 
 Choose your answer:
 
-**A.** 1GB
+**A.** Dennis Ritchie
 
-**B.** 512MB
+**B.** Tim Berners Lee
 
-**C.** Unlimited
+**C.** al-Khwārizmī
 
-**D.** 5GB
+**D.** Willis Ware
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **A**
-**1GB**
+**Dennis Ritchie**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
