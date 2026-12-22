@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ The C programming language was created by this American computer scientist. **
+**❓ Who is the founder of Palantir?**
 
 Choose your answer:
 
-**A.** Dennis Ritchie
+**A.** Peter Thiel
 
-**B.** Tim Berners Lee
+**B.** Marc Benioff
 
-**C.** al-Khwārizmī
+**C.** Mark Zuckerberg
 
-**D.** Willis Ware
+**D.** Jack Dorsey
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **A**
-**Dennis Ritchie**
+**Peter Thiel**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
