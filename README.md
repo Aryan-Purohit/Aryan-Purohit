@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ Who is the founder of Palantir?**
+**❓ What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?**
 
 Choose your answer:
 
-**A.** Peter Thiel
+**A.** Coffee Lake
 
-**B.** Marc Benioff
+**B.** Broadwell
 
-**C.** Mark Zuckerberg
+**C.** Sandy Bridge
 
-**D.** Jack Dorsey
+**D.** Skylake
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **A**
-**Peter Thiel**
+**Coffee Lake**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
