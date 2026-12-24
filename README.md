@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?**
+**❓ The acronym "RIP" stands for which of these?**
 
 Choose your answer:
 
-**A.** Coffee Lake
+**A.** Routine Inspection Protocol
 
-**B.** Broadwell
+**B.** Routing Information Protocol
 
-**C.** Sandy Bridge
+**C.** Regular Interval Processes
 
-**D.** Skylake
+**D.** Runtime Instance Processes
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**Coffee Lake**
+### ✅ Correct Answer: **B**
+**Routing Information Protocol**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
