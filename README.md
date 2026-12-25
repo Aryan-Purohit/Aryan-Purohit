@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ The acronym "RIP" stands for which of these?**
+**❓ This mobile OS held the largest market share in 2012.**
 
 Choose your answer:
 
-**A.** Routine Inspection Protocol
+**A.** Android
 
-**B.** Routing Information Protocol
+**B.** BlackBerry
 
-**C.** Regular Interval Processes
+**C.** Symbian
 
-**D.** Runtime Instance Processes
+**D.** iOS
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Routing Information Protocol**
+### ✅ Correct Answer: **D**
+**iOS**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
