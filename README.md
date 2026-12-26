@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ This mobile OS held the largest market share in 2012.**
+**❓ What language does Node.js use?**
 
 Choose your answer:
 
-**A.** Android
+**A.** JavaScript
 
-**B.** BlackBerry
+**B.** Joomla Source Code
 
-**C.** Symbian
+**C.** Java
 
-**D.** iOS
+**D.** Java Source
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**iOS**
+### ✅ Correct Answer: **A**
+**JavaScript**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
