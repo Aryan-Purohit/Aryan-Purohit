@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What language does Node.js use?**
+**❓ Which of these is not a layer in the OSI model for data communications?**
 
 Choose your answer:
 
-**A.** JavaScript
+**A.** Physical Layer
 
-**B.** Joomla Source Code
+**B.** Application Layer
 
-**C.** Java
+**C.** Connection Layer
 
-**D.** Java Source
+**D.** Transport Layer
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**JavaScript**
+### ✅ Correct Answer: **C**
+**Connection Layer**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
