@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ Which of these is not a layer in the OSI model for data communications?**
+**❓ HTML is what type of language?**
 
 Choose your answer:
 
-**A.** Physical Layer
+**A.** Programming Language
 
-**B.** Application Layer
+**B.** Macro Language
 
-**C.** Connection Layer
+**C.** Markup Language
 
-**D.** Transport Layer
+**D.** Scripting Language
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **C**
-**Connection Layer**
+**Markup Language**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
