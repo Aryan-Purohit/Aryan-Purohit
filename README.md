@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ HTML is what type of language?**
+**❓ How many bytes are in a single Kibibyte?**
 
 Choose your answer:
 
-**A.** Programming Language
+**A.** 1240
 
-**B.** Macro Language
+**B.** 1000
 
-**C.** Markup Language
+**C.** 2400
 
-**D.** Scripting Language
+**D.** 1024
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Markup Language**
+### ✅ Correct Answer: **D**
+**1024**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
