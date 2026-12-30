@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ How many bytes are in a single Kibibyte?**
+**❓ Which of these people was NOT a founder of Apple Inc?**
 
 Choose your answer:
 
-**A.** 1240
+**A.** Ronald Wayne
 
-**B.** 1000
+**B.** Steve Wozniak
 
-**C.** 2400
+**C.** Steve Jobs
 
-**D.** 1024
+**D.** Jonathan Ive
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **D**
-**1024**
+**Jonathan Ive**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
