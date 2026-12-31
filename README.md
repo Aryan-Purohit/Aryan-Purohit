@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ Which of these people was NOT a founder of Apple Inc?**
+**❓ How long is an IPv6 address?**
 
 Choose your answer:
 
-**A.** Ronald Wayne
+**A.** 64 bits
 
-**B.** Steve Wozniak
+**B.** 128 bits
 
-**C.** Steve Jobs
+**C.** 32 bits
 
-**D.** Jonathan Ive
+**D.** 128 bytes
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**Jonathan Ive**
+### ✅ Correct Answer: **B**
+**128 bits**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
