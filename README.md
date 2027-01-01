@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ How long is an IPv6 address?**
+**❓ What does the term GPU stand for?**
 
 Choose your answer:
 
-**A.** 64 bits
+**A.** Gaming Processor Unit
 
-**B.** 128 bits
+**B.** Graphical Proprietary Unit
 
-**C.** 32 bits
+**C.** Graphics Processing Unit
 
-**D.** 128 bytes
+**D.** Graphite Producing Unit
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**128 bits**
+### ✅ Correct Answer: **C**
+**Graphics Processing Unit**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
