@@ -34,23 +34,23 @@
 
 ## 🧠 Daily Programming Trivia
 
-**❓ What does the term GPU stand for?**
+**❓ Which of these is the name for the failed key escrow device introduced by the National Security Agency in 1993?**
 
 Choose your answer:
 
-**A.** Gaming Processor Unit
+**A.** Enigma Machine
 
-**B.** Graphical Proprietary Unit
+**B.** Skipjack
 
-**C.** Graphics Processing Unit
+**C.** Nautilus
 
-**D.** Graphite Producing Unit
+**D.** Clipper Chip
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Graphics Processing Unit**
+### ✅ Correct Answer: **D**
+**Clipper Chip**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
